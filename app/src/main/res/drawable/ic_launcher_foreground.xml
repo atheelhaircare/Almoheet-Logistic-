@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered Paint Droplet inside safe zone -->
+    <path
+        android:fillColor="#FF26A69A"
+        android:pathData="M54,24C54,24,36,44,36,54C36,63.9,44.1,72,54,72C63.9,72,72,63.9,72,54C72,44,54,24,54,24ZM54,66C47.4,66,42,60.6,42,54C42,48.5,50.2,36.5,54,31.2C57.8,36.5,66,48.4,66,54C66,60.6,60.6,66,54,66Z" />
+    <!-- Wave line representing Ocean -->
+    <path
+        android:fillColor="#FF0288D1"
+        android:pathData="M30,78Q36,75,42,78Q48,81,54,78Q60,75,66,78Q72,81,78,78"
+        android:strokeColor="#FF0288D1"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+</vector>
